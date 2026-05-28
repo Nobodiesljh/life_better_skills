@@ -6,7 +6,7 @@ An AI skills set which I want to use it to make life better.
 
 ---
 
-## �� Skills 列表
+## Skills 列表
 
 | Skill 名称 | 适用场景 | 入口文档 |
 |---|---|---|
@@ -14,7 +14,7 @@ An AI skills set which I want to use it to make life better.
 
 ---
 
-## �� food-ingredients-extractor（美食原材料提取助手）
+## food-ingredients-extractor（美食原材料提取助手）
 
 ### 功能简介
 
@@ -40,7 +40,7 @@ An AI skills set which I want to use it to make life better.
 
 | 原材料卡片 | 烹饪流程图 |
 |:---:|:---:|
-| ![辣椒酱牛肉-原材料卡片](./food-ingredients-extractor/assets/辣椒酱牛肉_card.png) | ![辣椒酱牛肉-烹饪流程](./food-ingredients-extractor/assets/辣椒酱牛肉_flow.png) |
+| ![辣椒酱牛肉-原材料卡片](./food-ingredients-extractor/assets/辣椒酱牛肉_card.svg) | ![辣椒酱牛肉-烹饪流程](./food-ingredients-extractor/assets/辣椒酱牛肉_flow.svg) |
 | 按 **主料 / 辅料 / 调味料 / 其他** 分类呈现，清晰一目了然 | 从「食材准备」到「收汁装盘」，每步标注所需材料 |
 
 ### 目录结构
@@ -101,6 +101,6 @@ python3 food-ingredients-extractor/scripts/render_cards.py \
 
 ---
 
-## �� License
+## License
 
 MIT
